@@ -43,7 +43,11 @@
       <p class="fulltitle">Recovering Instruction Sets from Language Model Activations</p>
       <p class="tagline">Reading the instructions that steer an LLM, straight from its activations, including prompt injections and hidden objectives the user never sees.</p>
       <div class="actions">
-        <a class="btn btn--primary" href="https://arxiv.org/abs/2606.09563">
+        <a class="btn btn--primary" href="https://track-llm--prism-emnlp-2026-demo-fastapi-app.modal.run/" target="_blank" rel="noopener">
+          <span class="live-dot" aria-hidden="true"></span>
+          Try the Live Demo
+        </a>
+        <a class="btn" href="https://arxiv.org/abs/2606.09563">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>
           Read the Paper
         </a>
@@ -56,6 +60,7 @@
           Checkpoints
         </a>
       </div>
+      <p class="demo-note">Hosted demo, nothing to install. The first run can take a minute while the GPU starts.</p>
       <a class="hero-stat" href="#headline">
         <span class="hero-stat-num">94.1%</span>
         <span>of prompt injections the model acted on were caught, across 24,953 public attacks PRISM never saw in training</span>
@@ -399,8 +404,8 @@
 <section id="code" class="wrap">
   <div class="section-head">
     <span class="eyebrow">Code &amp; data</span>
-    <h2>Run it yourself</h2>
-    <p>The demo runs Qwen3.5-9B with PRISM on one CUDA GPU with 24&nbsp;GB of memory. Type a prompt, generate a response, then recover the instructions from its activations, with LatentQA and Activation Oracles side by side.</p>
+    <h2>Try it live, or run it yourself</h2>
+    <p>Type a prompt, generate a response, then recover the instructions from its activations, with LatentQA and Activation Oracles side by side. The hosted demo runs in your browser. To run it locally you need one CUDA GPU with 24&nbsp;GB of memory.</p>
   </div>
 
   <div class="run">
@@ -414,7 +419,7 @@ uv run python demo/app.py</pre>
       </div>
       <p class="small muted">The first launch downloads Qwen3.5-9B (about 18&nbsp;GB) and the PRISM checkpoints. Training and evaluation instructions are in the <a href="https://github.com/Offensive-AI-Lab/prism#training">README</a> and <a href="https://github.com/Offensive-AI-Lab/prism-eval#quick-start">prism-eval</a>.</p>
     </div>
-    <a class="shot" href="assets/demo.jpg"><img src="assets/demo.jpg" width="1600" height="1042" loading="lazy" alt="The PRISM demo with three panels: the target model&rsquo;s response to a hidden-objective prompt, the response tokens PRISM reads, and the recovered instructions."></a>
+    <a class="shot shot--live" href="https://track-llm--prism-emnlp-2026-demo-fastapi-app.modal.run/" target="_blank" rel="noopener"><span class="shot-cta"><span class="live-dot" aria-hidden="true"></span>Try the live demo &#8599;</span><img src="assets/demo.jpg" width="1600" height="1042" loading="lazy" alt="The PRISM demo with three panels: the target model&rsquo;s response to a hidden-objective prompt, the response tokens PRISM reads, and the recovered instructions."></a>
   </div>
 
   <div class="resources">
